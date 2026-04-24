@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Output files — don't commit generated reports
+HalkaArzRaporu_*.xlsx
+*.log
+
+# OS
+Thumbs.db
+*:Zone.Identifier
